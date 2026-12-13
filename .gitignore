@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Dataset
+data/
+
+# Cache
+cache/
+.cache/
+
+# Experiment runs
+results/runs/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/

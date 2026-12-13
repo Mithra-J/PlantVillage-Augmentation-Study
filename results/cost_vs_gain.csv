@@ -1,0 +1,13 @@
+config,rel_train_time,delta_acc
+C0_none,1.0,0.0
+C1_flip,1.0029,0.8388
+C2_rotation,1.862,0.7651
+C3_crop,1.4642,0.7692
+C4_colorjitter,1.5441,-0.5196
+C5_noise,1.0076,0.4623
+C6_cutout,1.005,0.2291
+C7_mixup,1.0054,0.8306
+C8_cutmix,1.0047,1.8862
+C9_flip_rot,1.9615,1.2602
+C10_flip_color,1.6614,0.5442
+C11_standard,2.7895,1.2193
